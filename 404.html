@@ -49,11 +49,11 @@
 
       <nav class="nav" id="site-nav" aria-label="Menu">
           <a class="nav__link" href="research.html">Research</a>
-          <a class="nav__link" href="projects.html">Projects</a>
+          <!-- <a class="nav__link" href="projects.html">Projects</a> -->
           <a class="nav__link" href="team.html">People</a>
           <a class="nav__link" href="publications.html">Publications</a>
           <a class="nav__link" href="tools.html">Tools and Datasets</a>
-          <a class="nav__link" href="news.html">News</a>
+          <!-- <a class="nav__link" href="news.html">News</a> -->
           <a class="nav__link" href="contact.html">Contact</a>
 
         <div class="header__tools">
@@ -106,21 +106,24 @@
       (function () {
         var moved = {
           '/recherche.html':       'research.html',
-          '/projets.html':         'projects.html',
+          '/projets.html':         'research.html',
           '/travaux.html':         'publications.html',
           '/outils.html':          'tools.html',
           '/equipe.html':          'team.html',
-          '/actualites.html':      'news.html',
+          '/actualites.html':      'index.html',
           '/me-contacter.html':    'contact.html',
           '/en/':                  'index.html',
           '/en/index.html':        'index.html',
           '/en/research.html':     'research.html',
-          '/en/projects.html':     'projects.html',
+          '/en/projects.html':     'research.html',
           '/en/publications.html': 'publications.html',
           '/en/tools.html':        'tools.html',
           '/en/team.html':         'team.html',
-          '/en/news.html':         'news.html',
-          '/en/contact.html':      'contact.html'
+          '/en/news.html':         'index.html',
+          '/en/contact.html':      'contact.html',
+          // Les projets ont rejoint la page Research, les actualités l'accueil.
+          '/projects.html':        'research.html',
+          '/news.html':            'index.html'
         };
         var target = moved[location.pathname];
         if (target) location.replace('/' + target + location.hash);

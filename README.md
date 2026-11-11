@@ -12,13 +12,11 @@ française a été retirée.
 ## Les fichiers
 
 ```
-index.html            l'accueil
-research.html         les trois axes, l'un sous l'autre
-projects.html         les projets, l'un sous l'autre
+index.html            l'accueil : la bio, les axes, les publications choisies, les actualités
+research.html         les trois axes, puis les projets
 publications.html     les publications (remplies par le navigateur, voir plus bas)
 tools.html            le code et les jeux de données
 team.html             l'équipe et les anciens membres
-news.html             les actualités
 contact.html          le contact
 404.html              la page servie pour une adresse inconnue
 
@@ -45,9 +43,9 @@ fichier de données en local.
 Chaque page porte des repères en commentaire : l'en-tête, le contenu, le pied
 de page. Le texte se trouve entre les deux.
 
-**L'en-tête est identique sur les huit pages, au caractère près.** C'est
+**L'en-tête est identique sur les six pages, au caractère près.** C'est
 volontaire : pour changer le menu ou un logo, faites une recherche et
-remplacement sur les huit fichiers, et ils resteront alignés. Le seul écart
+remplacement sur les six fichiers, et ils resteront alignés. Le seul écart
 voulu est `is-active` sur l'onglet de la page courante.
 
 ## Les publications se gèrent seules
