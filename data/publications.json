@@ -1,6 +1,6 @@
 {
   "source": "https://cv.hal.science/martin-thebault",
-  "fetched": "2026-12-08T16:45:40.852Z",
+  "fetched": "2026-12-16T01:14:39.841Z",
   "count": 57,
   "items": [
     {
@@ -104,14 +104,14 @@
       "thumb": 10073379,
       "abstract": "Cet article examine la méthodologie de placement de capteurs de température de l'air en milieu urbain, préalable à la caractérisation des îlots de chaleur et de fraîcheur urbains (ICU/IFU). Il s'inscrit dans le développement d'un outil d'aide à la décision multicritère pour choisir les sites à renaturer, d'abord à Avignon, puis sur d'autres communes. L'instrumentation urbaine dépend à la fois de contraintes techniques et de déterminants institutionnels, socio-économiques et politiques. Trois réseaux existants sont donc analysés. À Chambéry, cinq capteurs documentent l'effet avant/après de la désimperméabilisation d'un secteur dense (Curial). À Caen, des stations suivent le rafraîchissement apporté par les espaces verts existants (Vallée des Jardins). À Nice, le réseau compare le littoral et la basse vallée du Var et permet d'étudier la renaturation de la Promenade du Paillon. Les stratégies d'implantation varient selon les objectifs locaux et les contraintes de terrain, mais reposent sur des principes communs garantissant des mesures fiables et comparables. Ces retours d'expérience orientent le déploiement des 80 capteurs acquis par l'agglomération d'Avignon. Ce déploiement doit tenir compte des contraintes patrimoniales et des enjeux de santé et de sécurité, et peut s'appuyer sur des traitements SIG.",
       "keywords": [
-        "Multi-criteria decision support",
+        "Caen",
         "France",
         "Chambéry",
-        "Nice",
-        "Caen",
+        "Avignon",
         "Urban climate",
-        "Urban heat island",
-        "Urban cool island"
+        "Multi-criteria decision support",
+        "Urban renaturation",
+        "Temperature sensors"
       ]
     },
     {
