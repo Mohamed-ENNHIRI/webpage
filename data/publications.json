@@ -1,7 +1,7 @@
 {
   "source": "https://cv.hal.science/martin-thebault",
-  "fetched": "2026-12-16T01:14:39.841Z",
-  "count": 57,
+  "fetched": "2026-12-18T11:22:02.296Z",
+  "count": 58,
   "items": [
     {
       "id": "hal-05891992",
@@ -53,6 +53,35 @@
         "Spatiotemporal variability",
         "Shortwave radiation",
         "Urban fabric"
+      ]
+    },
+    {
+      "id": "hal-05837297",
+      "title": "Impact of the Spatial Aggregation Level on the Estimation of Regional Photovoltaic Production: A Case Study in Occitanie, France",
+      "authors": [
+        "Mohamed Ennhiri",
+        "Alessia Boccalatte",
+        "Stéphan Plassart",
+        "Boris Nérot",
+        "Martin Thebault"
+      ],
+      "year": 2026,
+      "type": "conference",
+      "venue": "EUPVSEC 2026",
+      "details": "Rotterdam (NL), NL",
+      "doi": "10.4229/EUPVSEC2026/5DO.19.2",
+      "pdf": "https://univ-smb.hal.science/hal-05837297/document",
+      "hal": "https://univ-smb.hal.science/hal-05837297v1",
+      "openAccess": true,
+      "thumb": null,
+      "abstract": "<div><p>Photovoltaics (PV) is central to meeting the Renewable Energy Directive III (RED III) target of a 49% renewable share in buildings by 2030. However, grid operators have little visibility on the installed capacity, in particular on rooftop systems, and therefore struggle to estimate its hourly production. This study proposes a reproducible top-down simulation chain, built only from open data, to estimate the PV production of an entire French region, here Occitanie (3,694 MWp). The same fleet is simulated at three spatial aggregation levels: regional (1 node), departmental (13 nodes) and municipal (3,065 nodes). Weather data, capacity registry, orientation distribution and physical models are held constant, so that only the number of nodes changes. Results are compared against the hourly series published by the French transmission system operator for 2023. With standard component parameters and no calibration, the departmental level reaches an hourly R² of 0.956 and matches the annual energy to within 0.5%. Refining from 1 to 13 nodes raises the hourly R² by 0.057, whereas a further refinement to 3,065 nodes adds 0.001. Fleet accuracy therefore stops improving beyond the departmental level. A finer aggregation is not needed to estimate the production of the whole fleet.</p></div>",
+      "keywords": [
+        "Photovolatic",
+        "Open data",
+        "TSO validation",
+        "PV monitoring",
+        "Spatial aggregation",
+        "Regional PV production"
       ]
     },
     {
