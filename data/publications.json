@@ -1,8 +1,33 @@
 {
   "source": "https://cv.hal.science/martin-thebault",
-  "fetched": "2026-08-30T19:00:47.815Z",
-  "count": 55,
+  "fetched": "2026-12-16T01:14:39.841Z",
+  "count": 57,
   "items": [
+    {
+      "id": "hal-05891992",
+      "title": "Cartographier le potentiel d'implantation de capteurs météorologiques urbains. Towards a reproducible open-source decision-support method (Avignon)",
+      "authors": [
+        "Louis Parey",
+        "Jérémy Bernard",
+        "Didier Josselin",
+        "Martin Thebault",
+        "Nicolas Viaux"
+      ],
+      "year": 2026,
+      "type": "conference",
+      "venue": "SAGEO 2026 : Spatial Analysis and GEOmatics",
+      "details": "Toulouse, FR",
+      "doi": "",
+      "pdf": "https://hal.science/hal-05891992/document",
+      "hal": "https://hal.science/hal-05891992v1",
+      "openAccess": true,
+      "thumb": 10073380,
+      "abstract": "Cet article présente une méthode reproductible d'aide à la décision, fondée sur les SIG, pour l'implantation de capteurs météorologiques en milieu urbain, appliquée à la ville d'Avignon. L'approche repose sur un scoring multicritère pondéré attribué à chaque support candidat (lampadaire ou arbre), à partir de données ouvertes disponibles à l'échelle nationale. Les critères combinent des facteurs morphologiques et climatiques (facteur de vue du ciel, zones climatiques locales), des indicateurs de représentativité humaine et des pénalités métrologiques. La méthode produit une carte de potentiel identifiant les secteurs spatialement favorables à la mesure, sans se substituer à l'expertise de terrain. Les résultats obtenus à Avignon ouvrent la voie à une mise à l'épreuve sur d'autres réseaux français déjà opérationnels.",
+      "keywords": [
+        "Sensors  urban climatology  potential map  multicriteria scoring  Avignon  GIS  decision support  open data  local climate zones  LCZ",
+        "Capteurs  climatologie urbaine  carte de potentiel  scoring multicritère  Avignon  SIG  aide à la décision  données ouvertes  zones climatiques locales  LCZ"
+      ]
+    },
     {
       "id": "hal-05645791",
       "title": "Detailed spatiotemporal analysis of shortwave radiation variability in an urban context using higher-order orthogonal decomposition",
@@ -55,6 +80,38 @@
         "Photovoltaïque",
         "Territoires",
         "Energie solaire"
+      ]
+    },
+    {
+      "id": "hal-05891920",
+      "title": "Observation de la température de l'air dans une optique de renaturation urbaine : objectifs, contraintes et retours d'expérience sur les territoires de Chambéry, Caen et Nice pour une application à Avignon",
+      "authors": [
+        "Louis Parey",
+        "Jérémy Bernard",
+        "Olivier Cantat",
+        "Didier Josselin",
+        "Martin Thebault",
+        "Nicolas Viaux"
+      ],
+      "year": 2026,
+      "type": "conference",
+      "venue": "Association Internationale de Climatologie",
+      "details": "211-212, Dijon, FR",
+      "doi": "",
+      "pdf": "https://hal.science/hal-05891920/document",
+      "hal": "https://hal.science/hal-05891920v1",
+      "openAccess": true,
+      "thumb": 10073379,
+      "abstract": "Cet article examine la méthodologie de placement de capteurs de température de l'air en milieu urbain, préalable à la caractérisation des îlots de chaleur et de fraîcheur urbains (ICU/IFU). Il s'inscrit dans le développement d'un outil d'aide à la décision multicritère pour choisir les sites à renaturer, d'abord à Avignon, puis sur d'autres communes. L'instrumentation urbaine dépend à la fois de contraintes techniques et de déterminants institutionnels, socio-économiques et politiques. Trois réseaux existants sont donc analysés. À Chambéry, cinq capteurs documentent l'effet avant/après de la désimperméabilisation d'un secteur dense (Curial). À Caen, des stations suivent le rafraîchissement apporté par les espaces verts existants (Vallée des Jardins). À Nice, le réseau compare le littoral et la basse vallée du Var et permet d'étudier la renaturation de la Promenade du Paillon. Les stratégies d'implantation varient selon les objectifs locaux et les contraintes de terrain, mais reposent sur des principes communs garantissant des mesures fiables et comparables. Ces retours d'expérience orientent le déploiement des 80 capteurs acquis par l'agglomération d'Avignon. Ce déploiement doit tenir compte des contraintes patrimoniales et des enjeux de santé et de sécurité, et peut s'appuyer sur des traitements SIG.",
+      "keywords": [
+        "Caen",
+        "France",
+        "Chambéry",
+        "Avignon",
+        "Urban climate",
+        "Multi-criteria decision support",
+        "Urban renaturation",
+        "Temperature sensors"
       ]
     },
     {
